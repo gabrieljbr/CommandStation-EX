@@ -34,9 +34,6 @@
 
 void halSetup() {
 
-// 400kHz
-  I2CManager.forceClock(400000);
-
   //=======================================================================
   // The following directives define auxiliary display devices.
   // These can be defined in addition to the system display (display
@@ -102,8 +99,6 @@ void halSetup() {
 
   // PCA9685::create(100, 16, 0x40);
   // PCA9685::create(116, 16, 0x41);
-  PCA9685::create(148, 16, 0x42);
-  PCA9685::create(132, 16, 0x43);
 
 
   //=======================================================================
