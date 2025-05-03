@@ -33,9 +33,9 @@
 //==========================================================================
 
 void halSetup() {
-
-// 400kHz
-  I2CManager.forceClock(400000);
+ 
+  // 100kHz para operacao
+  I2CManager.forceClock(100000);
 
   //=======================================================================
   // The following directives define auxiliary display devices.

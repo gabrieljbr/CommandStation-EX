@@ -11,7 +11,7 @@ SIGNAL(105, 0, 104) // [S 105] M1->LMain
 SIGNAL(107, 106, 0) // [S 115] Lead->LMain
 
 // [T 101 Left-Main-Lead]
-SERVO_TURNOUT(CP_101, 101, 265, 200, Medium, "Left-Main-Lead")
+SERVO_TURNOUT(CP_101, 101, 295, 210, Medium, "Left-Main-Lead")
 
 // ---------------------
 
@@ -47,7 +47,7 @@ SIGNAL(LEAD_YARD, 0, 0) // [S 131] LEAD-YARD
 SERVO_TURNOUT(CP_103, 116, 400, 300, Medium, "Crossover-Main-Lead")
 SERVO_TURNOUT(CP_104, 117, 400, 260, Medium, "Crossover-Lead-Main")
 SERVO_TURNOUT(CP_105, 118, 150, 240, Medium, "Crossover-Main-Main2")
-SERVO_TURNOUT(CP_106, 133, 475, 300, Medium, "Crossover-Main2-Main")
+SERVO_TURNOUT(CP_106, 133, 390, 210, Medium, "Crossover-Main2-Main")
 
 // ----Yard----
 SERVO_TURNOUT(YARD_EXIT, 134, 200, 400, Medium, "Lead-Yard")
