@@ -83,7 +83,7 @@ The configuration file for DCC-EX Command Station
 // NOTE: Not supported on Arduino Uno or Nano
 // Set to false if you not even want it on the Arduino Mega
 //
-#define ENABLE_WIFI true
+#define ENABLE_WIFI false
 
 /////////////////////////////////////////////////////////////////////////////////////
 //
