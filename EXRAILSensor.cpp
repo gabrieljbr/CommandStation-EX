@@ -59,7 +59,7 @@ void EXRAILSensor::checkAll() {
 
 bool EXRAILSensor::check() {
   // check for debounced change in this sensor 
-  inputState = RMFT2::readSensor(pin);
+  inputState = useAnalog?IODevice::readAnalogue(pin):RMFT2::readSensor(pin);
 
   // Check if changed since last time, and process changes.
   if (inputState == active) {// no change
@@ -77,24 +77,28 @@ bool EXRAILSensor::check() {
     active = inputState;
     latchDelay = minReadCount;  // Reset debounce counter
     if (onChange || active) {
-      new RMFT2(progCounter);
+      const FSH* reason=nullptr;
+      if (useAnalog) reason=F("ONBITMAP");
+      else if (onChange) reason=F("ONSENSOR");
+      else reason=F("ONBUTTON");
+      RMFT2::startNonRecursiveTask(reason, pin, progCounter,0);
       return true;  // Don't check any more sensors on this entry
     }
     return false; 
 }
 
-EXRAILSensor::EXRAILSensor(VPIN _pin, int _progCounter, bool _onChange) {
-  // Add to the start of the list
-  //DIAG(F("ONthing vpin=%d at %d"), _pin, _progCounter);
+EXRAILSensor::EXRAILSensor(VPIN _pin, int _progCounter, bool _onChange, bool _useAnalog) {
+
   nextSensor = firstSensor;
   firstSensor = this;
 
   pin=_pin;
   progCounter=_progCounter;
   onChange=_onChange;
+  useAnalog=_useAnalog;
 
   IODevice::configureInput(pin, true);   
-  active = IODevice::read(pin);
+  active = useAnalog?IODevice::readAnalogue(pin): IODevice::read(pin);
   inputState = active;
   latchDelay = minReadCount;
 }
