@@ -33,9 +33,8 @@
 //==========================================================================
 
 void halSetup() {
-
-// 400kHz
-  I2CManager.forceClock(400000);
+  // Force slower I2C clock (50 kHz) for reliability over long layout cables.
+  I2CManager.forceClock(50000);
 
   //=======================================================================
   // The following directives define auxiliary display devices.
@@ -102,8 +101,8 @@ void halSetup() {
 
   // PCA9685::create(100, 16, 0x40);
   // PCA9685::create(116, 16, 0x41);
-  PCA9685::create(132, 16, 0x43);
   PCA9685::create(148, 16, 0x42);
+  PCA9685::create(132, 16, 0x43);
 
 
   //=======================================================================

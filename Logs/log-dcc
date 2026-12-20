@@ -1,0 +1,84 @@
+15:10:30.295: [T 101 1]  TX: Turnout Cmd: ID: 101, State: THROWN
+15:10:30.309: [H 101 1]   RX: Turnout Reply: ID: 101, Dir: THROWN
+15:10:33.204: [T 102 1]  TX: Turnout Cmd: ID: 102, State: THROWN
+15:10:33.214: [H 102 1]   RX: Turnout Reply: ID: 102, Dir: THROWN
+15:10:33.250: [@ 0 3 "Free RAM= 3334b"]   RX: LCD Text 'Free RAM= 3334b', disp 0, line 3
+15:10:35.662: [T 103 1]  TX: Turnout Cmd: ID: 103, State: THROWN
+15:10:35.669: [X]   RX: No Sensor/Turnout/Output Reply 
+15:10:39.539: [T 105 1]  TX: Turnout Cmd: ID: 105, State: THROWN
+15:10:39.552: [H 105 1]   RX: Turnout Reply: ID: 105, Dir: THROWN
+15:10:39.581: [@ 0 3 "Free RAM= 3312b"]   RX: LCD Text 'Free RAM= 3312b', disp 0, line 3
+15:10:39.624: [H 106 1]   RX: Turnout Reply: ID: 106, Dir: THROWN
+15:10:56.540: [T 103 0]  TX: Turnout Cmd: ID: 103, State: CLOSED
+15:10:56.548: [X]   RX: No Sensor/Turnout/Output Reply 
+15:11:00.955: [T 104 1]  TX: Turnout Cmd: ID: 104, State: THROWN
+15:11:00.964: [H 104 1]   RX: Turnout Reply: ID: 104, Dir: THROWN
+15:11:07.824: [T 106 0]  TX: Turnout Cmd: ID: 106, State: CLOSED
+15:11:07.836: [H 106 0]   RX: Turnout Reply: ID: 106, Dir: CLOSED
+15:11:07.931: [H 105 0]   RX: Turnout Reply: ID: 105, Dir: CLOSED
+15:11:12.694: [T 101 0]  TX: Turnout Cmd: ID: 101, State: CLOSED
+15:11:12.703: [H 101 0]   RX: Turnout Reply: ID: 101, Dir: CLOSED
+15:11:17.788: [T 103 1]  TX: Turnout Cmd: ID: 103, State: THROWN
+15:11:17.791: [X]   RX: No Sensor/Turnout/Output Reply 
+15:11:19.968: [T 102 0]  TX: Turnout Cmd: ID: 102, State: CLOSED
+15:11:19.970: [H 102 0]   RX: Turnout Reply: ID: 102, Dir: CLOSED
+15:11:20.017: [@ 0 3 "Free RAM= 3305b"]   RX: LCD Text 'Free RAM= 3305b', disp 0, line 3
+15:11:23.956: [T 105 1]  TX: Turnout Cmd: ID: 105, State: THROWN
+15:11:23.965: [H 105 1]   RX: Turnout Reply: ID: 105, Dir: THROWN
+15:11:24.087: [H 106 1]   RX: Turnout Reply: ID: 106, Dir: THROWN
+15:11:29.953: [T 106 0]  TX: Turnout Cmd: ID: 106, State: CLOSED
+15:11:29.957: [H 106 0]   RX: Turnout Reply: ID: 106, Dir: CLOSED
+15:11:29.999: [H 105 0]   RX: Turnout Reply: ID: 105, Dir: CLOSED
+15:11:36.649: [T 101 1]  TX: Turnout Cmd: ID: 101, State: THROWN
+15:11:36.657: [H 101 1]   RX: Turnout Reply: ID: 101, Dir: THROWN
+15:11:44.591: [T 102 1]  TX: Turnout Cmd: ID: 102, State: THROWN
+15:11:44.596: [H 102 1]   RX: Turnout Reply: ID: 102, Dir: THROWN
+15:11:50.143: [T 103 0]  TX: Turnout Cmd: ID: 103, State: CLOSED
+15:11:50.153: [X]   RX: No Sensor/Turnout/Output Reply 
+15:11:54.518: [T 103 1]  TX: Turnout Cmd: ID: 103, State: THROWN
+15:11:54.530: [X]   RX: No Sensor/Turnout/Output Reply 
+15:12:03.724: [T 103 0]  TX: Turnout Cmd: ID: 103, State: CLOSED
+15:12:03.733: [X]   RX: No Sensor/Turnout/Output Reply 
+15:12:07.264: [T 103 1]  TX: Turnout Cmd: ID: 103, State: THROWN
+15:12:07.276: [X]   RX: No Sensor/Turnout/Output Reply 
+15:12:10.133: [T 104 0]  TX: Turnout Cmd: ID: 104, State: CLOSED
+15:12:10.144: [H 104 0]   RX: Turnout Reply: ID: 104, Dir: CLOSED
+15:12:13.374: [T 105 1]  TX: Turnout Cmd: ID: 105, State: THROWN
+15:12:13.379: [H 105 1]   RX: Turnout Reply: ID: 105, Dir: THROWN
+15:12:13.416: [H 106 1]   RX: Turnout Reply: ID: 106, Dir: THROWN
+15:12:15.248: [T 106 0]  TX: Turnout Cmd: ID: 106, State: CLOSED
+15:12:15.258: [H 106 0]   RX: Turnout Reply: ID: 106, Dir: CLOSED
+15:12:15.353: [H 105 0]   RX: Turnout Reply: ID: 105, Dir: CLOSED
+15:12:20.013: [T 102 0]  TX: Turnout Cmd: ID: 102, State: CLOSED
+15:12:20.021: [H 102 0]   RX: Turnout Reply: ID: 102, Dir: CLOSED
+15:12:24.104: [T 101 0]  TX: Turnout Cmd: ID: 101, State: CLOSED
+15:12:24.129: [H 101 0]   RX: Turnout Reply: ID: 101, Dir: CLOSED
+15:12:26.383: [T 107 1]  TX: Turnout Cmd: ID: 107, State: THROWN
+15:12:26.392: [H 107 1]   RX: Turnout Reply: ID: 107, Dir: THROWN
+15:12:29.732: [T 106 1]  TX: Turnout Cmd: ID: 106, State: THROWN
+15:12:29.740: [H 106 1]   RX: Turnout Reply: ID: 106, Dir: THROWN
+15:12:29.859: [H 105 1]   RX: Turnout Reply: ID: 105, Dir: THROWN
+15:12:33.414: [T 103 0]  TX: Turnout Cmd: ID: 103, State: CLOSED
+15:12:33.422: [X]   RX: No Sensor/Turnout/Output Reply 
+15:12:35.669: [T 104 1]  TX: Turnout Cmd: ID: 104, State: THROWN
+15:12:35.678: [H 104 1]   RX: Turnout Reply: ID: 104, Dir: THROWN
+15:13:47.260: [T 102 1]  TX: Turnout Cmd: ID: 102, State: THROWN
+15:13:47.264: [H 102 1]   RX: Turnout Reply: ID: 102, Dir: THROWN
+15:13:47.320: [@ 0 3 "Free RAM= 3295b"]   RX: LCD Text 'Free RAM= 3295b', disp 0, line 3
+15:13:47.422: [T 102 0]  TX: Turnout Cmd: ID: 102, State: CLOSED
+15:13:47.435: [H 102 0]   RX: Turnout Reply: ID: 102, Dir: CLOSED
+15:13:47.579: [T 104 0]  TX: Turnout Cmd: ID: 104, State: CLOSED
+15:13:47.581: [H 104 0]   RX: Turnout Reply: ID: 104, Dir: CLOSED
+15:13:47.632: [T 105 0]  TX: Turnout Cmd: ID: 105, State: CLOSED
+15:13:47.634: [H 105 0]   RX: Turnout Reply: ID: 105, Dir: CLOSED
+15:13:47.736: [H 106 0]   RX: Turnout Reply: ID: 106, Dir: CLOSED
+15:14:20.384: [T 101 1]  TX: Turnout Cmd: ID: 101, State: THROWN
+15:14:20.396: [H 101 1]   RX: Turnout Reply: ID: 101, Dir: THROWN
+15:14:20.517: [* PCA9685 I2C:0x43 failed I2C bus timeout *]   RX: DIAG: PCA9685 I2C:0x43 failed I2C bus timeout 
+15:14:20.525: [* PCA9685 I2C:0x43 failed I2C bus timeout *]   RX: DIAG: PCA9685 I2C:0x43 failed I2C bus timeout 
+15:14:20.602: [* PCA9685 I2C:0x43 failed I2C bus timeout *]   RX: DIAG: PCA9685 I2C:0x43 failed I2C bus timeout 
+15:14:20.685: [* PCA9685 I2C:0x43 failed I2C bus timeout *]   RX: DIAG: PCA9685 I2C:0x43 failed I2C bus timeout 
+15:14:20.760: [* PCA9685 I2C:0x43 failed I2C bus timeout *]   RX: DIAG: PCA9685 I2C:0x43 failed I2C bus timeout 
+15:14:23.804: [T 102 1]  TX: Turnout Cmd: ID: 102, State: THROWN
+15:14:23.816: [H 102 1]   RX: Turnout Reply: ID: 102, Dir: THROWN
+15:14:23.958: [* PCA9685 I2C:0x42 failed I2C bus timeout *]   RX: DIAG: PCA9685 I2C:0x42 failed I2C bus timeout 
