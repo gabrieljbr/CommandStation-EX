@@ -1,0 +1,65 @@
+Board,I2C Address,Address Jumpers,Channel,VPIN,Type,Name,ID,Location / Description,LED Color / Servo Angles
+Board #1,0x40,None (default),0,100,Signal,L_MAIN_M1,102,LMain -> M1 (Top head),GREEN
+Board #1,0x40,None (default),1,101,Signal,L_MAIN_M1,102,LMain -> M1 (Top head),AMBER / Yellow
+Board #1,0x40,None (default),2,102,Signal,L_MAIN_M1,102,LMain -> M1 (Top head),RED
+Board #1,0x40,None (default),3,103,Signal,L_MAIN_LEAD,105,LMain -> Lead (Bottom head),GREEN
+Board #1,0x40,None (default),4,104,Signal,L_MAIN_LEAD,105,LMain -> Lead (Bottom head),AMBER / Yellow
+Board #1,0x40,None (default),5,105,Signal,L_MAIN_LEAD,105,LMain -> Lead (Bottom head),RED
+Board #1,0x40,None (default),6,106,Unused,,,,
+Board #1,0x40,None (default),7,107,Unused,,,,
+Board #1,0x40,None (default),8,108,Signal,M1_L_MAIN,109,M1 -> LMain,GREEN
+Board #1,0x40,None (default),9,109,Signal,M1_L_MAIN,109,M1 -> LMain,RED
+Board #1,0x40,None (default),10,110,Unused,,,,
+Board #1,0x40,None (default),11,111,Unused,,,,
+Board #1,0x40,None (default),12,112,Signal,LEAD_L_MAIN,113,Lead -> LMain,AMBER / Yellow
+Board #1,0x40,None (default),13,113,Signal,LEAD_L_MAIN,113,Lead -> LMain,RED
+Board #1,0x40,None (default),14,114,Unused,,,,
+Board #1,0x40,None (default),15,115,Turnout,CP_101,101,Left-Main-Lead,Thrown=295 / Closed=210 (Medium)
+Board #2,0x41,A0 bridged,0,116,Turnout,CP_103,103,Crossover-Main-Lead,Thrown=400 / Closed=300 (Medium)
+Board #2,0x41,A0 bridged,1,117,Turnout,CP_104,104,Crossover-Lead-Main,Thrown=400 / Closed=260 (Medium)
+Board #2,0x41,A0 bridged,2,118,Turnout,CP_105,105,Crossover-Main-Main2,Thrown=150 / Closed=240 (Medium)
+Board #2,0x41,A0 bridged,3,119,Unused,,,,
+Board #2,0x41,A0 bridged,4,120,Signal,M1_M1,122,M1 -> M1 (Top head),GREEN
+Board #2,0x41,A0 bridged,5,121,Signal,M1_M1,122,M1 -> M1 (Top head),AMBER / Yellow
+Board #2,0x41,A0 bridged,6,122,Signal,M1_M1,122,M1 -> M1 (Top head),RED
+Board #2,0x41,A0 bridged,7,123,Unused,,,,
+Board #2,0x41,A0 bridged,8,124,Signal,M1_M2,125,M1 -> M2 (Middle head),AMBER / Yellow
+Board #2,0x41,A0 bridged,9,125,Signal,M1_M2,125,M1 -> M2 (Middle head),RED
+Board #2,0x41,A0 bridged,10,126,Signal,M1_YARD,126,M1 -> Yard (Bottom head),RED
+Board #2,0x41,A0 bridged,11,127,Unused,,,,
+Board #2,0x41,A0 bridged,12,128,Signal,LEAD_M2,129,Lead -> M2 (Top head),AMBER / Yellow
+Board #2,0x41,A0 bridged,13,129,Signal,LEAD_M2,129,Lead -> M2 (Top head),RED
+Board #2,0x41,A0 bridged,14,130,Signal,LEAD_YARD,130,Lead -> Yard (Bottom head),RED
+Board #2,0x41,A0 bridged,15,131,Unused,,,,
+Board #3,0x43,A0 + A1 bridged,0,132,Unused,,,,
+Board #3,0x43,A0 + A1 bridged,1,133,Turnout,CP_106,106,Crossover-Main2-Main,Thrown=390 / Closed=210 (Medium)
+Board #3,0x43,A0 + A1 bridged,2,134,Turnout,YARD_EXIT,107,Lead-Yard,Thrown=200 / Closed=400 (Medium)
+Board #3,0x43,A0 + A1 bridged,3,135,Unused,,,,
+Board #3,0x43,A0 + A1 bridged,4,136,Signal,M1_M1_M2,138,M1 -> M1 (Westbound),GREEN
+Board #3,0x43,A0 + A1 bridged,5,137,Signal,M1_M1_M2,138,M1 -> M1 (Westbound),AMBER / Yellow
+Board #3,0x43,A0 + A1 bridged,6,138,Signal,M1_M1_M2,138,M1 -> M1 (Westbound),RED
+Board #3,0x43,A0 + A1 bridged,7,139,Unused,,,,
+Board #3,0x43,A0 + A1 bridged,8,140,Signal,M2_M1,141,M2 -> M1 (Top head),AMBER / Yellow
+Board #3,0x43,A0 + A1 bridged,9,141,Signal,M2_M1,141,M2 -> M1 (Top head),RED
+Board #3,0x43,A0 + A1 bridged,10,142,Signal,M2_LEAD,143,M2 -> Lead (Bottom head),AMBER / Yellow
+Board #3,0x43,A0 + A1 bridged,11,143,Signal,M2_LEAD,143,M2 -> Lead (Bottom head),RED
+Board #3,0x43,A0 + A1 bridged,12,144,Unused,,,,
+Board #3,0x43,A0 + A1 bridged,13,145,Unused,,,,
+Board #3,0x43,A0 + A1 bridged,14,146,Signal,YARD,147,Yard Exit,AMBER / Yellow
+Board #3,0x43,A0 + A1 bridged,15,147,Signal,YARD,147,Yard Exit,RED
+Board #4,0x42,A1 bridged,0,148,Turnout,CP_102,102,Right-Main-Main2,Thrown=200 / Closed=370 (Medium)
+Board #4,0x42,A1 bridged,1,149,Unused,,,,
+Board #4,0x42,A1 bridged,2,150,Unused,,,,
+Board #4,0x42,A1 bridged,3,151,Unused,,,,
+Board #4,0x42,A1 bridged,4,152,Signal,R_MAIN_M1,154,RMain -> M1 (Top head),GREEN
+Board #4,0x42,A1 bridged,5,153,Signal,R_MAIN_M1,154,RMain -> M1 (Top head),AMBER / Yellow
+Board #4,0x42,A1 bridged,6,154,Signal,R_MAIN_M1,154,RMain -> M1 (Top head),RED
+Board #4,0x42,A1 bridged,7,155,Unused,,,,
+Board #4,0x42,A1 bridged,8,156,Signal,R_MAIN_M2,158,RMain -> M2 (Bottom head),GREEN
+Board #4,0x42,A1 bridged,9,157,Signal,R_MAIN_M2,158,RMain -> M2 (Bottom head),AMBER / Yellow
+Board #4,0x42,A1 bridged,10,158,Signal,R_MAIN_M2,158,RMain -> M2 (Bottom head),RED
+Board #4,0x42,A1 bridged,11,159,Unused,,,,
+Board #4,0x42,A1 bridged,12,160,Signal,M1_R_MAIN,161,M1 -> RMain,GREEN
+Board #4,0x42,A1 bridged,13,161,Signal,M1_R_MAIN,161,M1 -> RMain,RED
+Board #4,0x42,A1 bridged,14,162,Signal,M2_R_MAIN,163,M2 -> RMain,AMBER / Yellow
+Board #4,0x42,A1 bridged,15,163,Signal,M2_R_MAIN,163,M2 -> RMain,RED

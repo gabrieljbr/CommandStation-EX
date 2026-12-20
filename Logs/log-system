@@ -1,0 +1,438 @@
+15:04:41,487 apps.util.Log4JUtil                   INFO  - ****** JMRI log ******* [main]
+15:04:41,519 apps.util.Log4JUtil                   INFO  - This log is stored in file: /home/pi/.jmri/log/session.log [main]
+15:04:41,521 apps.util.Log4JUtil                   INFO  - This log is appended to file: /home/pi/.jmri/log/messages.log [main]
+15:04:41,621 apps.Apps                             INFO  - PanelPro version 5.15.7+R380e60fa42 starts under Java 17.0.19 on Linux arm v6.12.87+rpt-rpi-v7 at Mon May 18 15:04:41 EDT 2026 [main]
+15:04:42,444 t.permission.DefaultPermissionManager INFO  - Permission file: /home/pi/.jmri/.permissions.xml [main]
+15:04:42,507 t.permission.DefaultPermissionManager INFO  - Permission system is enabled: no [main]
+15:04:42,596 apps.Apps                             INFO  - Starting with profile DCC.3f4cd52a [main]
+15:04:42,796 jmri.util.node.NodeIdentity           INFO  - Using c6f3cdb0-4677-11e9-8000-b827eb71f7dc as the JMRI storage identity for profile id 3f4cd52a [AWT-EventQueue-0]
+15:04:43,549 xml.AbstractSerialConnectionConfigXml INFO  - Starting to connect for "DCC++" [main]
+15:04:43,665 jmri.jmrix.dccpp.serial.DCCppAdapter  INFO  - Connecting DCC++ to ttyACM0 Arduino Mega 2560 [main]
+15:04:43,672 jmri.jmrix.dccpp.serial.DCCppAdapter  INFO  - DCC++: Port Arduino Mega 2560 opened at 115200 baud, sees DTR: true RTS: true DSR: false CTS: true DCD: false flow: NONE [main]
+15:04:43,954 mrix.dccpp.DCCppInitializationManager INFO  - DCC++/DCC-EX Initialization Complete [main]
+15:04:43,964 xml.AbstractSerialConnectionConfigXml INFO  - Starting to connect for "DCC++2" [main]
+15:04:44,009 jmri.jmrix.dccpp.serial.DCCppAdapter  INFO  - Connecting DCC++ to ttyUSB0 USB Serial [main]
+15:04:44,013 jmri.jmrix.dccpp.serial.DCCppAdapter  INFO  - DCC++2: Port USB Serial opened at 115200 baud, sees DTR: true RTS: true DSR: false CTS: false DCD: false flow: NONE [main]
+15:04:44,020 mrix.dccpp.DCCppInitializationManager INFO  - DCC++/DCC-EX Initialization Complete [main]
+15:04:44,709 jmri.jmrix.dccpp.DCCppCommandStation  INFO  - Station Type set to 'DCC-EX' [AWT-EventQueue-0]
+15:04:44,713 jmri.jmrix.dccpp.DCCppCommandStation  INFO  - Build set to 'master-202607180814Z' [AWT-EventQueue-0]
+15:04:44,715 jmri.jmrix.dccpp.DCCppCommandStation  INFO  - Version set to '5.6.3' [AWT-EventQueue-0]
+15:04:44,735 jmri.jmrix.dccpp.DCCppCommandStation  INFO  - changing maxNumSlots from 12 to 50 [AWT-EventQueue-0]
+15:04:45,958 jmri.jmrit.roster.Roster              INFO  - Reading roster file with rootFromName(/home/pi/JMRI_UserFiles/roster.xml) [main]
+15:04:46,218 jmri.jmrix.dccpp.DCCppCommandStation  INFO  - Station Type set to 'DCC-EX' [AWT-EventQueue-0]
+15:04:46,220 jmri.jmrix.dccpp.DCCppCommandStation  INFO  - Build set to 'master-202607061216Z' [AWT-EventQueue-0]
+15:04:46,222 jmri.jmrix.dccpp.DCCppCommandStation  INFO  - Version set to '5.6.1' [AWT-EventQueue-0]
+15:04:46,484 jmri.jmrix.dccpp.DCCppCommandStation  INFO  - changing maxNumSlots from 12 to 50 [AWT-EventQueue-0]
+15:04:51,482 jmri.util.startup.PerformScriptModel  INFO  - Running script /home/pi/JMRI_UserFiles/jython/DCC++EX Commands 3.1.py [main]
+15:04:52,813 jmri.web.server.WebServer             INFO  - Starting Web Server on port 12080 [WebServer]
+15:04:53,082 jmri.web.server.WebServer             INFO  - Starting ZeroConfService _http._tcp.local for Web Server with properties {path=/, json=5.4.0} [WebServer]
+15:04:56,702 jmri.jmrit.withrottle.FacelessServer  INFO  - Published ZeroConf service for 'rpi-jmri dcc++._withrottle._tcp.local.' on 192.168.6.1:12090 [WiThrottleServer]
+15:04:56,704 jmri.jmrit.withrottle.FacelessServer  INFO  - Creating new WiThrottle DeviceServer(socket) on port 12090, waiting for incoming connection... [WiThrottleServer]
+15:05:06,855 jmri.script.JmriScriptEngineManager   ERROR - File /home/pi/JMRI_UserFiles/jython/DCC++EX Commands 3.1.py not found. [main]
+15:05:06,882 jmri.util.FileUtilSupport             INFO  - File path program: is /home/pi/JMRI/ [main]
+15:05:06,883 jmri.util.FileUtilSupport             INFO  - File path preference: is /home/pi/JMRI_UserFiles/ [main]
+15:05:06,885 jmri.util.FileUtilSupport             INFO  - File path profile: is /home/pi/.jmri/DCC/ [main]
+15:05:06,886 jmri.util.FileUtilSupport             INFO  - File path settings: is /home/pi/.jmri/ [main]
+15:05:06,887 jmri.util.FileUtilSupport             INFO  - File path home: is /home/pi/ [main]
+15:05:06,888 jmri.util.FileUtilSupport             INFO  - File path scripts: is /home/pi/JMRI_UserFiles/jython/ [main]
+15:05:10,862 apps.PanelPro.PanelPro                INFO  - Main initialization done [main]
+15:10:16,920 jmri.jmrit.audio.JoalAudioFactory     INFO  - Initialised JOAL using OpenAL: vendor - OpenAL Community version - 1.1 ALSOFT 1.23.1 [Listed Table Generation]
+15:10:17,240 s.configurexml.DefaultIdTagManagerXml INFO  - Using PanelProIdTags.xml for tag storage [Listed Table Generation]
+15:10:17,419 s.configurexml.DefaultIdTagManagerXml INFO  - Using PanelProRailComIdTags.xml for tag storage [Listed Table Generation]
+15:13:44,220 jmri.jmrit.withrottle.FacelessServer  INFO  - Creating new WiThrottle DeviceServer(socket) on port 12090, waiting for incoming connection... [WiThrottleServer]
+15:13:44,223 jmri.jmrit.withrottle.DeviceServer    INFO  - Received Name: Engine Driver 263895 [DeviceServer-1]
+15:13:52,804 jmri.jmrit.withrottle.DeviceServer    INFO  - Received Name: Engine Driver 263895 [DeviceServer-1]
+----------- Begin Stack Trace -----------
+-----------------------------------------
+[50] WebServer-50
+  java.base@17.0.19/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@17.0.19/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+  java.base@17.0.19/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+  app//org.eclipse.jetty.util.BlockingArrayQueue.poll(BlockingArrayQueue.java:382)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.idleJobPoll(QueuedThreadPool.java:875)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:925)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[56] WebServer-56
+  java.base@17.0.19/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@17.0.19/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+  java.base@17.0.19/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+  app//org.eclipse.jetty.util.BlockingArrayQueue.poll(BlockingArrayQueue.java:382)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.idleJobPoll(QueuedThreadPool.java:875)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:925)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[35] JmDNS(jmri-b827eb010613-3f4cd52a).State.Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.lang.Object.wait(Object.java:338)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:537)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[22] serial.SerialDCCppPacketizer Receive thread
+  app//com.fazecast.jSerialComm.SerialPort.readBytes(Native Method)
+  app//com.fazecast.jSerialComm.SerialPort.readBytes(SerialPort.java:906)
+  app//com.fazecast.jSerialComm.SerialPort$SerialPortInputStream.read(SerialPort.java:2213)
+  app//jmri.jmrix.ReplaceableInputStream.read(ReplaceableInputStream.java:33)
+  java.base@17.0.19/java.io.DataInputStream.read(DataInputStream.java:151)
+  app//jmri.jmrix.AbstractMRTrafficController.readByteProtected(AbstractMRTrafficController.java:1002)
+  app//jmri.jmrix.dccpp.DCCppPacketizer.loadChars(DCCppPacketizer.java:152)
+  app//jmri.jmrix.AbstractMRTrafficController.handleOneIncomingReply(AbstractMRTrafficController.java:1106)
+  app//jmri.jmrix.AbstractMRTrafficController.receiveLoop(AbstractMRTrafficController.java:915)
+  app//jmri.jmrix.AbstractMRTrafficController$2.run(AbstractMRTrafficController.java:838)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[21] serial.SerialDCCppPacketizer Transmit thread
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  app//jmri.jmrix.AbstractMRTrafficController.transmitLoop(AbstractMRTrafficController.java:451)
+  app//jmri.jmrix.dccpp.DCCppTrafficController.transmitLoop(DCCppTrafficController.java:45)
+  app//jmri.jmrix.AbstractMRTrafficController$1.run(AbstractMRTrafficController.java:805)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[62] Cleaner-0
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+  java.base@17.0.19/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:140)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+  java.base@17.0.19/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:162)
+-----------------------------------------
+[32] JmDNS(jmri-b827eb010613-3f4cd52a).State.Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[3] Finalizer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+  java.base@17.0.19/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:176)
+  java.base@17.0.19/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:172)
+-----------------------------------------
+[17] AWT-EventQueue-0
+  java.base/java.lang.Thread.getStackTrace(Thread.java:1619)
+  apps.SystemConsole.performStackTrace(SystemConsole.java:502)
+  apps.SystemConsole.lambda$createFrame$3(SystemConsole.java:240)
+  java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+  java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2313)
+  java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:405)
+  java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+  java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+  java.desktop/java.awt.Component.processMouseEvent(Component.java:6626)
+  java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3389)
+  java.desktop/java.awt.Component.processEvent(Component.java:6391)
+  java.desktop/java.awt.Container.processEvent(Container.java:2266)
+  java.desktop/java.awt.Component.dispatchEventImpl(Component.java:5001)
+  java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+  java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+  java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+  java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+  java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+  java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+  java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+  java.desktop/java.awt.Component.dispatchEvent(Component.java:4833)
+  java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+  java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+  java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+  java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+  java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+  java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+  java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+  java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+  java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+  java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+  java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+  java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+  java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+  java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+  java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+  java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+  java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+-----------------------------------------
+[38] JmDNS(jmri-b827eb010613-3f4cd52a).State.Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[34] JmDNS(jmri-b827eb010613-3f4cd52a).Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[29] JmDNS(jmri-b827eb010613-3f4cd52a).State.Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[37] JmDNS(jmri-b827eb010613-3f4cd52a).Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[42] JmDNS(fe80-0-0-0-66cb-af0c-88d-ad86-wlan0.local.).Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[54] WebServer-54
+  java.base@17.0.19/sun.nio.ch.EPoll.wait(Native Method)
+  java.base@17.0.19/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:118)
+  java.base@17.0.19/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:129)
+  java.base@17.0.19/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:146)
+  app//org.eclipse.jetty.io.ManagedSelector$SelectorProducer.select(ManagedSelector.java:472)
+  app//org.eclipse.jetty.io.ManagedSelector$SelectorProducer.produce(ManagedSelector.java:409)
+  app//org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.produceTask(EatWhatYouKill.java:360)
+  app//org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:184)
+  app//org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:171)
+  app//org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:129)
+  app//org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:375)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:806)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:938)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[13] AWT-XAWT
+  java.desktop@17.0.19/sun.awt.X11.XToolkit.waitForEvents(Native Method)
+  java.desktop@17.0.19/sun.awt.X11.XToolkit.run(XToolkit.java:689)
+  java.desktop@17.0.19/sun.awt.X11.XToolkit.run(XToolkit.java:653)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[75] command-audio-0
+  java.base@17.0.19/java.lang.Thread.sleep(Native Method)
+  app//jmri.jmrit.audio.AbstractAudioThread.snooze(AbstractAudioThread.java:116)
+  app//jmri.jmrit.audio.AudioCommandThread.run(AudioCommandThread.java:53)
+-----------------------------------------
+[28] JmDNS(jmri-b827eb010613-3f4cd52a).Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[57] SocketListener(192-168-6-1.local.)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive0(Native Method)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receiveIntoNativeBuffer(DatagramChannelImpl.java:750)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive(DatagramChannelImpl.java:728)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.trustedBlockingReceive(DatagramChannelImpl.java:666)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.blockingReceive(DatagramChannelImpl.java:635)
+  java.base@17.0.19/sun.nio.ch.DatagramSocketAdaptor.receive(DatagramSocketAdaptor.java:240)
+  java.base@17.0.19/java.net.DatagramSocket.receive(DatagramSocket.java:700)
+  app//javax.jmdns.impl.SocketListener.run(SocketListener.java:41)
+-----------------------------------------
+[65] DestroyJavaVM
+-----------------------------------------
+[10] Notification Thread
+-----------------------------------------
+[4] Signal Dispatcher
+-----------------------------------------
+[30] SocketListener(jmri-b827eb010613-3f4cd52a)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive0(Native Method)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receiveIntoNativeBuffer(DatagramChannelImpl.java:750)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive(DatagramChannelImpl.java:728)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.trustedBlockingReceive(DatagramChannelImpl.java:666)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.blockingReceive(DatagramChannelImpl.java:635)
+  java.base@17.0.19/sun.nio.ch.DatagramSocketAdaptor.receive(DatagramSocketAdaptor.java:240)
+  java.base@17.0.19/java.net.DatagramSocket.receive(DatagramSocket.java:700)
+  app//javax.jmdns.impl.SocketListener.run(SocketListener.java:41)
+-----------------------------------------
+[58] JmDNS(192-168-6-1.local.).Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[23] JMRI Common Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[48] WebServer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.lang.Object.wait(Object.java:338)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool.join(QueuedThreadPool.java:567)
+  app//org.eclipse.jetty.server.Server.join(Server.java:550)
+  app//jmri.web.server.WebServer$ServerThread.run(WebServer.java:429)
+-----------------------------------------
+[51] WebServer-51-acceptor-0@af33fd-ServerConnector@126effd{HTTP/1.1, (http/1.1)}{0.0.0.0:12080}
+  java.base@17.0.19/sun.nio.ch.Net.accept(Native Method)
+  java.base@17.0.19/sun.nio.ch.ServerSocketChannelImpl.implAccept(ServerSocketChannelImpl.java:425)
+  java.base@17.0.19/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:391)
+  app//org.eclipse.jetty.server.ServerConnector.accept(ServerConnector.java:385)
+  app//org.eclipse.jetty.server.AbstractConnector$Acceptor.run(AbstractConnector.java:702)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:806)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:938)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[69] Timer-0
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[18] TimerQueue
+  java.base@17.0.19/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@17.0.19/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+  java.base@17.0.19/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+  java.base@17.0.19/java.util.concurrent.DelayQueue.take(DelayQueue.java:229)
+  java.desktop@17.0.19/javax.swing.TimerQueue.run(TimerQueue.java:172)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[52] WebServer-52
+  java.base@17.0.19/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@17.0.19/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+  java.base@17.0.19/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+  app//org.eclipse.jetty.util.BlockingArrayQueue.poll(BlockingArrayQueue.java:382)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.idleJobPoll(QueuedThreadPool.java:875)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:925)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[27] SocketListener(jmri-b827eb010613-3f4cd52a)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive0(Native Method)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receiveIntoNativeBuffer(DatagramChannelImpl.java:750)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive(DatagramChannelImpl.java:728)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.trustedBlockingReceive(DatagramChannelImpl.java:666)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.blockingReceive(DatagramChannelImpl.java:635)
+  java.base@17.0.19/sun.nio.ch.DatagramSocketAdaptor.receive(DatagramSocketAdaptor.java:240)
+  java.base@17.0.19/java.net.DatagramSocket.receive(DatagramSocket.java:700)
+  app//javax.jmdns.impl.SocketListener.run(SocketListener.java:41)
+-----------------------------------------
+[43] JmDNS(fe80-0-0-0-66cb-af0c-88d-ad86-wlan0.local.).State.Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[26] WiThrottleServer
+  java.base@17.0.19/sun.nio.ch.Net.accept(Native Method)
+  java.base@17.0.19/sun.nio.ch.NioSocketImpl.accept(NioSocketImpl.java:760)
+  java.base@17.0.19/java.net.ServerSocket.implAccept(ServerSocket.java:675)
+  java.base@17.0.19/java.net.ServerSocket.platformImplAccept(ServerSocket.java:641)
+  java.base@17.0.19/java.net.ServerSocket.implAccept(ServerSocket.java:617)
+  java.base@17.0.19/java.net.ServerSocket.implAccept(ServerSocket.java:574)
+  java.base@17.0.19/java.net.ServerSocket.accept(ServerSocket.java:532)
+  app//jmri.jmrit.withrottle.FacelessServer.listen(FacelessServer.java:67)
+  app//jmri.jmrit.withrottle.DeviceManager$DeviceManagerThread.run(DeviceManager.java:63)
+-----------------------------------------
+[59] JmDNS(192-168-6-1.local.).State.Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[9] Common-Cleaner
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+  java.base@17.0.19/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:140)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+  java.base@17.0.19/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:162)
+-----------------------------------------
+[36] SocketListener(jmri-b827eb010613-3f4cd52a)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive0(Native Method)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receiveIntoNativeBuffer(DatagramChannelImpl.java:750)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive(DatagramChannelImpl.java:728)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.trustedBlockingReceive(DatagramChannelImpl.java:666)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.blockingReceive(DatagramChannelImpl.java:635)
+  java.base@17.0.19/sun.nio.ch.DatagramSocketAdaptor.receive(DatagramSocketAdaptor.java:240)
+  java.base@17.0.19/java.net.DatagramSocket.receive(DatagramSocket.java:700)
+  app//javax.jmdns.impl.SocketListener.run(SocketListener.java:41)
+-----------------------------------------
+[78] Connector-Scheduler-126effd-1
+  java.base@17.0.19/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@17.0.19/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+  java.base@17.0.19/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+  java.base@17.0.19/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3465)
+  java.base@17.0.19/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3436)
+  java.base@17.0.19/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1630)
+  java.base@17.0.19/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1170)
+  java.base@17.0.19/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+  java.base@17.0.19/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1062)
+  java.base@17.0.19/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
+  java.base@17.0.19/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[16] AWT-Shutdown
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.lang.Object.wait(Object.java:338)
+  java.desktop@17.0.19/sun.awt.AWTAutoShutdown.run(AWTAutoShutdown.java:291)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[41] SocketListener(fe80-0-0-0-66cb-af0c-88d-ad86-wlan0.local.)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive0(Native Method)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receiveIntoNativeBuffer(DatagramChannelImpl.java:750)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.receive(DatagramChannelImpl.java:728)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.trustedBlockingReceive(DatagramChannelImpl.java:666)
+  java.base@17.0.19/sun.nio.ch.DatagramChannelImpl.blockingReceive(DatagramChannelImpl.java:635)
+  java.base@17.0.19/sun.nio.ch.DatagramSocketAdaptor.receive(DatagramSocketAdaptor.java:240)
+  java.base@17.0.19/java.net.DatagramSocket.receive(DatagramSocket.java:700)
+  app//javax.jmdns.impl.SocketListener.run(SocketListener.java:41)
+-----------------------------------------
+[53] WebServer-53
+  java.base@17.0.19/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@17.0.19/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+  java.base@17.0.19/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:401)
+  java.base@17.0.19/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:903)
+  app//org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.reservedWait(ReservedThreadExecutor.java:304)
+  app//org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:366)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:806)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:938)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[39] Multihomed mDNS.Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[25] serial.SerialDCCppPacketizer Receive thread
+  app//com.fazecast.jSerialComm.SerialPort.readBytes(Native Method)
+  app//com.fazecast.jSerialComm.SerialPort.readBytes(SerialPort.java:906)
+  app//com.fazecast.jSerialComm.SerialPort$SerialPortInputStream.read(SerialPort.java:2213)
+  app//jmri.jmrix.ReplaceableInputStream.read(ReplaceableInputStream.java:33)
+  java.base@17.0.19/java.io.DataInputStream.read(DataInputStream.java:151)
+  app//jmri.jmrix.AbstractMRTrafficController.readByteProtected(AbstractMRTrafficController.java:1002)
+  app//jmri.jmrix.dccpp.DCCppPacketizer.loadChars(DCCppPacketizer.java:152)
+  app//jmri.jmrix.AbstractMRTrafficController.handleOneIncomingReply(AbstractMRTrafficController.java:1106)
+  app//jmri.jmrix.AbstractMRTrafficController.receiveLoop(AbstractMRTrafficController.java:915)
+  app//jmri.jmrix.AbstractMRTrafficController$2.run(AbstractMRTrafficController.java:838)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[12] Java2D Disposer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+  java.base@17.0.19/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:176)
+  java.desktop@17.0.19/sun.java2d.Disposer.run(Disposer.java:145)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[31] JmDNS(jmri-b827eb010613-3f4cd52a).Timer
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  java.base@17.0.19/java.util.TimerThread.mainLoop(Timer.java:563)
+  java.base@17.0.19/java.util.TimerThread.run(Timer.java:516)
+-----------------------------------------
+[49] WebServer-49
+  java.base@17.0.19/sun.nio.ch.EPoll.wait(Native Method)
+  java.base@17.0.19/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:118)
+  java.base@17.0.19/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:129)
+  java.base@17.0.19/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:146)
+  app//org.eclipse.jetty.io.ManagedSelector$SelectorProducer.select(ManagedSelector.java:472)
+  app//org.eclipse.jetty.io.ManagedSelector$SelectorProducer.produce(ManagedSelector.java:409)
+  app//org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.produceTask(EatWhatYouKill.java:360)
+  app//org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:184)
+  app//org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:171)
+  app//org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.produce(EatWhatYouKill.java:135)
+  app//org.eclipse.jetty.io.ManagedSelector$$Lambda$483/0x44f04ce0.run(Unknown Source)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:806)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:938)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[55] WebServer-55
+  java.base@17.0.19/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@17.0.19/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+  java.base@17.0.19/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+  app//org.eclipse.jetty.util.BlockingArrayQueue.poll(BlockingArrayQueue.java:382)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.idleJobPoll(QueuedThreadPool.java:875)
+  app//org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:925)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+[2] Reference Handler
+  java.base@17.0.19/java.lang.ref.Reference.waitForReferencePendingList(Native Method)
+  java.base@17.0.19/java.lang.ref.Reference.processPendingReferences(Reference.java:253)
+  java.base@17.0.19/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:215)
+-----------------------------------------
+[24] serial.SerialDCCppPacketizer Transmit thread
+  java.base@17.0.19/java.lang.Object.wait(Native Method)
+  app//jmri.jmrix.AbstractMRTrafficController.transmitLoop(AbstractMRTrafficController.java:451)
+  app//jmri.jmrix.dccpp.DCCppTrafficController.transmitLoop(DCCppTrafficController.java:45)
+  app//jmri.jmrix.AbstractMRTrafficController$1.run(AbstractMRTrafficController.java:805)
+  java.base@17.0.19/java.lang.Thread.run(Thread.java:840)
+-----------------------------------------
+-----------  End Stack Trace  -----------
+  
