@@ -57,10 +57,10 @@ Generated from [myAutomation.h](myAutomation.h), [signalDefinitions.h](signalDef
 | **0** | 100 | Signal | `L_MAIN_M1` (ID `102`) | LMain → M1 (Top head) | **GREEN** |
 | **1** | 101 | Signal | `L_MAIN_M1` (ID `102`) | LMain → M1 (Top head) | **AMBER / Yellow** |
 | **2** | 102 | Signal | `L_MAIN_M1` (ID `102`) | LMain → M1 (Top head) | **RED** |
-| **3** | 103 | Signal | `L_MAIN_LEAD` (ID `105`) | LMain → Lead (Bottom head) | **GREEN** |
-| **4** | 104 | Signal | `L_MAIN_LEAD` (ID `105`) | LMain → Lead (Bottom head) | **AMBER / Yellow** |
-| **5** | 105 | Signal | `L_MAIN_LEAD` (ID `105`) | LMain → Lead (Bottom head) | **RED** |
-| **6** | 106 | — | *Unused* | | |
+| **3** | 103 | — | *Unused* | | |
+| **4** | 104 | Signal | `L_MAIN_LEAD` (ID `106`) | LMain → Lead (Bottom head) | **GREEN** |
+| **5** | 105 | Signal | `L_MAIN_LEAD` (ID `106`) | LMain → Lead (Bottom head) | **AMBER / Yellow** |
+| **6** | 106 | Signal | `L_MAIN_LEAD` (ID `106`) | LMain → Lead (Bottom head) | **RED** |
 | **7** | 107 | — | *Unused* | | |
 | **8** | 108 | Signal | `M1_L_MAIN` (ID `109`) | M1 → LMain | **GREEN** |
 | **9** | 109 | Signal | `M1_L_MAIN` (ID `109`) | M1 → LMain | **RED** |

@@ -2,10 +2,10 @@ Board,I2C Address,Address Jumpers,Channel,VPIN,Type,Name,ID,Location / Descripti
 Board #1,0x40,None (default),0,100,Signal,L_MAIN_M1,102,LMain -> M1 (Top head),GREEN
 Board #1,0x40,None (default),1,101,Signal,L_MAIN_M1,102,LMain -> M1 (Top head),AMBER / Yellow
 Board #1,0x40,None (default),2,102,Signal,L_MAIN_M1,102,LMain -> M1 (Top head),RED
-Board #1,0x40,None (default),3,103,Signal,L_MAIN_LEAD,105,LMain -> Lead (Bottom head),GREEN
-Board #1,0x40,None (default),4,104,Signal,L_MAIN_LEAD,105,LMain -> Lead (Bottom head),AMBER / Yellow
-Board #1,0x40,None (default),5,105,Signal,L_MAIN_LEAD,105,LMain -> Lead (Bottom head),RED
-Board #1,0x40,None (default),6,106,Unused,,,,
+Board #1,0x40,None (default),3,103,Unused,,,,
+Board #1,0x40,None (default),4,104,Signal,L_MAIN_LEAD,106,LMain -> Lead (Bottom head),GREEN
+Board #1,0x40,None (default),5,105,Signal,L_MAIN_LEAD,106,LMain -> Lead (Bottom head),AMBER / Yellow
+Board #1,0x40,None (default),6,106,Signal,L_MAIN_LEAD,106,LMain -> Lead (Bottom head),RED
 Board #1,0x40,None (default),7,107,Unused,,,,
 Board #1,0x40,None (default),8,108,Signal,M1_L_MAIN,109,M1 -> LMain,GREEN
 Board #1,0x40,None (default),9,109,Signal,M1_L_MAIN,109,M1 -> LMain,RED
